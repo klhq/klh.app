@@ -439,10 +439,7 @@ async function fetchQuotes(
 }
 
 function getGitHubToken(): string | undefined {
-  const envToken =
-    getEnv('CONTENT_GITHUB_TOKEN') ??
-    getEnv('GH_TOKEN') ??
-    getEnv('GITHUB_TOKEN');
+  const envToken = getEnv('CONTENT_GITHUB_TOKEN');
   if (envToken) return envToken;
 
   try {

@@ -11,13 +11,13 @@ jobs:
     steps:
       - name: Verify required secrets are set
         env:
-          GH_PAT: ${{ secrets.GH_PAT }}
+          CONTENT_GITHUB_TOKEN: ${{ secrets.CONTENT_GITHUB_TOKEN }}
           REGISTRY_PUSH_TOKEN: ${{ secrets.REGISTRY_PUSH_TOKEN }}
           KOMODO_API_KEY: ${{ secrets.KOMODO_API_KEY }}
           KOMODO_API_SECRET: ${{ secrets.KOMODO_API_SECRET }}
         run: |
           missing=""
-          [ -z "$GH_PAT" ] && missing="$missing GH_PAT"
+          [ -z "$CONTENT_GITHUB_TOKEN" ] && missing="$missing CONTENT_GITHUB_TOKEN"
           [ -z "$REGISTRY_PUSH_TOKEN" ] && missing="$missing REGISTRY_PUSH_TOKEN"
           [ -z "$KOMODO_API_KEY" ] && missing="$missing KOMODO_API_KEY"
           [ -z "$KOMODO_API_SECRET" ] && missing="$missing KOMODO_API_SECRET"
@@ -34,7 +34,7 @@ jobs:
       - name: Fetch remote content
         env:
           CONTENT_REPO: 'klhq/klh-content'
-          CONTENT_GITHUB_TOKEN: ${{ secrets.GH_PAT }}
+          CONTENT_GITHUB_TOKEN: ${{ secrets.CONTENT_GITHUB_TOKEN }}
         run: |
           # Fetch latest content into src/content before docker build
           if command -v bun >/dev/null 2>&1; then
