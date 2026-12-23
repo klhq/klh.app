@@ -1,6 +1,7 @@
 'use client';
-import { FC, useState, useEffect } from 'react';
+import { FC, useState } from 'react';
 import { Palette, Check } from 'lucide-react';
+import { useTheme } from '@klhapp/theme/react';
 import {
   Tooltip,
   TooltipTrigger,
@@ -11,7 +12,6 @@ import {
   PopoverTrigger,
   PopoverContent,
 } from '@/components/ui/popover';
-import { THEME_PRESET_NAMES, getPresetCSSVariables } from '@/theme';
 import Button from './Button';
 import clsx from 'clsx';
 
@@ -30,36 +30,10 @@ const PRESET_LABELS: Record<string, string> = {
 
 const ColorPresetSwitcher: FC = () => {
   const [open, setOpen] = useState(false);
-  const [activePreset, setActivePreset] = useState('default');
-
-  // Restore saved preset from localStorage after mount to avoid SSR hydration mismatch
-  useEffect(() => {
-    try {
-      const saved = localStorage.getItem('klh_color_preset');
-      if (saved && THEME_PRESET_NAMES.includes(saved)) {
-        setActivePreset(saved); // eslint-disable-line react-hooks/set-state-in-effect -- intentional: syncing browser-only localStorage state after mount
-      }
-    } catch {
-      // Ignore storage errors
-    }
-  }, []);
-
-  // Apply CSS variables whenever the active preset changes
-  useEffect(() => {
-    const vars = getPresetCSSVariables(activePreset);
-    const root = document.documentElement;
-    for (const [key, val] of Object.entries(vars)) {
-      root.style.setProperty(key, val);
-    }
-  }, [activePreset]);
+  const { theme: activePreset, themes, setTheme } = useTheme();
 
   const selectPreset = (presetName: string) => {
-    setActivePreset(presetName);
-    try {
-      localStorage.setItem('klh_color_preset', presetName);
-    } catch {
-      // Ignore storage errors
-    }
+    setTheme(presetName);
     setOpen(false);
   };
 
@@ -94,7 +68,7 @@ const ColorPresetSwitcher: FC = () => {
           Color Scheme
         </div>
         <div className="flex flex-col gap-1 max-h-60 overflow-y-auto">
-          {THEME_PRESET_NAMES.map((name) => (
+          {themes.map((name) => (
             <button
               key={name}
               type="button"

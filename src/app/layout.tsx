@@ -5,7 +5,7 @@ import { ThemeProvider } from '@klhapp/theme/react';
 import { ThemeScript } from '@klhapp/theme/react/script';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import './globals.css';
-import { getThemeCSSVariables } from '@/theme';
+import { getDefaultThemePreset, THEME_PRESET_NAMES } from '@/theme';
 import { cn } from "@/lib/utils";
 
 const geist = Geist({
@@ -49,7 +49,7 @@ export const metadata: Metadata = {
   description: 'Personal site — resume, blog, and experiments',
 };
 
-const themeCSSVariables = getThemeCSSVariables();
+const defaultThemePreset = getDefaultThemePreset();
 
 export default function RootLayout({
   children,
@@ -60,14 +60,28 @@ export default function RootLayout({
     <html
       className={cn("print:hidden", "font-sans", geist.variable)}
       lang="en"
-      style={themeCSSVariables as React.CSSProperties}
       suppressHydrationWarning
     >
       <head>
-        <ThemeScript modeAttribute="class" modeValue={{ light: '', dark: 'dark' }} modeStorageKey="theme" />
+        <ThemeScript
+          modeAttribute="class"
+          modeValue={{ light: '', dark: 'dark' }}
+          modeStorageKey="theme"
+          themeAttribute="data-theme"
+          themeStorageKey="klh_color_preset"
+          defaultTheme={defaultThemePreset}
+        />
       </head>
       <body className={`${geist.variable} ${jetbrainsMono.variable} font-sans`}>
-        <ThemeProvider modeAttribute="class" modeValue={{ light: '', dark: 'dark' }} modeStorageKey="theme">
+        <ThemeProvider
+          modeAttribute="class"
+          modeValue={{ light: '', dark: 'dark' }}
+          modeStorageKey="theme"
+          themeAttribute="data-theme"
+          themeStorageKey="klh_color_preset"
+          themes={THEME_PRESET_NAMES}
+          defaultTheme={defaultThemePreset}
+        >
           <TooltipProvider delay={200}>
             {children}
           </TooltipProvider>

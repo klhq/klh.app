@@ -1,0 +1,182 @@
+/* Generated from ./themes.json — palette presets for @klhapp/theme data-theme axis */
+
+:root,
+[data-theme="default"] {
+  --theme-primary-400: 167 139 250;
+  --theme-primary-500: 139 92 246;
+  --theme-primary-600: 124 58 237;
+  --theme-blob-1: 139 92 246;
+  --theme-blob-2: 59 130 246;
+  --theme-blob-3: 217 70 239;
+  --theme-blob-4: 139 92 246;
+  --theme-gradient-from-light: 15 23 42;
+  --theme-gradient-via-light: 15 23 42;
+  --theme-gradient-to-light: 124 58 237;
+  --theme-gradient-from-dark: 248 250 252;
+  --theme-gradient-via-dark: 248 250 252;
+  --theme-gradient-to-dark: 167 139 250;
+  --theme-print-accent: 79 70 229;
+  --theme-print-text: 15 23 42;
+}
+
+[data-theme="meta"] {
+  --theme-primary-400: 66 147 249;
+  --theme-primary-500: 24 119 242;
+  --theme-primary-600: 0 100 224;
+  --theme-blob-1: 24 119 242;
+  --theme-blob-2: 0 100 224;
+  --theme-blob-3: 66 147 249;
+  --theme-blob-4: 24 119 242;
+  --theme-gradient-from-light: 0 100 224;
+  --theme-gradient-via-light: 24 119 242;
+  --theme-gradient-to-light: 66 147 249;
+  --theme-gradient-from-dark: 66 147 249;
+  --theme-gradient-via-dark: 24 119 242;
+  --theme-gradient-to-dark: 107 173 252;
+  --theme-print-accent: 0 100 224;
+  --theme-print-text: 28 30 33;
+}
+
+[data-theme="amazon"] {
+  --theme-primary-400: 255 180 77;
+  --theme-primary-500: 255 153 0;
+  --theme-primary-600: 255 136 0;
+  --theme-blob-1: 255 153 0;
+  --theme-blob-2: 35 47 62;
+  --theme-blob-3: 255 180 77;
+  --theme-blob-4: 255 153 0;
+  --theme-gradient-from-light: 35 47 62;
+  --theme-gradient-via-light: 35 47 62;
+  --theme-gradient-to-light: 255 153 0;
+  --theme-gradient-from-dark: 248 250 252;
+  --theme-gradient-via-dark: 248 250 252;
+  --theme-gradient-to-dark: 255 180 77;
+  --theme-print-accent: 255 136 0;
+  --theme-print-text: 15 17 17;
+}
+
+[data-theme="apple"] {
+  --theme-primary-400: 142 142 147;
+  --theme-primary-500: 99 99 102;
+  --theme-primary-600: 72 72 74;
+  --theme-blob-1: 142 142 147;
+  --theme-blob-2: 174 174 178;
+  --theme-blob-3: 199 199 204;
+  --theme-blob-4: 142 142 147;
+  --theme-gradient-from-light: 0 0 0;
+  --theme-gradient-via-light: 28 28 30;
+  --theme-gradient-to-light: 99 99 102;
+  --theme-gradient-from-dark: 255 255 255;
+  --theme-gradient-via-dark: 229 229 234;
+  --theme-gradient-to-dark: 174 174 178;
+  --theme-print-accent: 0 0 0;
+  --theme-print-text: 0 0 0;
+}
+
+[data-theme="microsoft"] {
+  --theme-primary-400: 47 141 217;
+  --theme-primary-500: 0 120 212;
+  --theme-primary-600: 0 99 177;
+  --theme-blob-1: 0 120 212;
+  --theme-blob-2: 127 186 0;
+  --theme-blob-3: 255 185 0;
+  --theme-blob-4: 242 80 34;
+  --theme-gradient-from-light: 0 99 177;
+  --theme-gradient-via-light: 0 120 212;
+  --theme-gradient-to-light: 47 141 217;
+  --theme-gradient-from-dark: 96 173 234;
+  --theme-gradient-via-dark: 47 141 217;
+  --theme-gradient-to-dark: 149 199 239;
+  --theme-print-accent: 0 99 177;
+  --theme-print-text: 23 23 23;
+}
+
+[data-theme="netflix"] {
+  --theme-primary-400: 242 78 86;
+  --theme-primary-500: 229 9 20;
+  --theme-primary-600: 185 9 11;
+  --theme-blob-1: 229 9 20;
+  --theme-blob-2: 20 20 20;
+  --theme-blob-3: 242 78 86;
+  --theme-blob-4: 229 9 20;
+  --theme-gradient-from-light: 0 0 0;
+  --theme-gradient-via-light: 20 20 20;
+  --theme-gradient-to-light: 229 9 20;
+  --theme-gradient-from-dark: 255 255 255;
+  --theme-gradient-via-dark: 229 9 20;
+  --theme-gradient-to-dark: 242 78 86;
+  --theme-print-accent: 185 9 11;
+  --theme-print-text: 0 0 0;
+}
+
+[data-theme="spotify"] {
+  --theme-primary-400: 80 227 137;
+  --theme-primary-500: 30 215 96;
+  --theme-primary-600: 29 185 84;
+  --theme-blob-1: 30 215 96;
+  --theme-blob-2: 29 185 84;
+  --theme-blob-3: 80 227 137;
+  --theme-blob-4: 30 215 96;
+  --theme-gradient-from-light: 25 20 20;
+  --theme-gradient-via-light: 25 20 20;
+  --theme-gradient-to-light: 30 215 96;
+  --theme-gradient-from-dark: 255 255 255;
+  --theme-gradient-via-dark: 255 255 255;
+  --theme-gradient-to-dark: 80 227 137;
+  --theme-print-accent: 29 185 84;
+  --theme-print-text: 0 0 0;
+}
+
+[data-theme="canva"] {
+  --theme-primary-400: 179 140 255;
+  --theme-primary-500: 0 196 204;
+  --theme-primary-600: 125 42 232;
+  --theme-blob-1: 0 196 204;
+  --theme-blob-2: 139 61 255;
+  --theme-blob-3: 0 196 204;
+  --theme-blob-4: 125 42 232;
+  --theme-gradient-from-light: 0 196 204;
+  --theme-gradient-via-light: 125 42 232;
+  --theme-gradient-to-light: 139 61 255;
+  --theme-gradient-from-dark: 0 196 204;
+  --theme-gradient-via-dark: 125 42 232;
+  --theme-gradient-to-dark: 139 61 255;
+  --theme-print-accent: 125 42 232;
+  --theme-print-text: 30 41 59;
+}
+
+[data-theme="trust-wallet"] {
+  --theme-primary-400: 0 139 255;
+  --theme-primary-500: 4 0 255;
+  --theme-primary-600: 27 192 210;
+  --theme-blob-1: 4 0 255;
+  --theme-blob-2: 65 247 154;
+  --theme-blob-3: 27 192 210;
+  --theme-blob-4: 4 0 255;
+  --theme-gradient-from-light: 15 23 42;
+  --theme-gradient-via-light: 4 0 255;
+  --theme-gradient-to-light: 65 247 154;
+  --theme-gradient-from-dark: 248 250 252;
+  --theme-gradient-via-dark: 0 139 255;
+  --theme-gradient-to-dark: 65 247 154;
+  --theme-print-accent: 27 192 210;
+  --theme-print-text: 15 23 42;
+}
+
+[data-theme="appier"] {
+  --theme-primary-400: 0 212 255;
+  --theme-primary-500: 29 46 255;
+  --theme-primary-600: 22 38 217;
+  --theme-blob-1: 29 46 255;
+  --theme-blob-2: 0 212 255;
+  --theme-blob-3: 22 38 217;
+  --theme-blob-4: 29 46 255;
+  --theme-gradient-from-light: 10 14 39;
+  --theme-gradient-via-light: 29 46 255;
+  --theme-gradient-to-light: 0 212 255;
+  --theme-gradient-from-dark: 248 250 252;
+  --theme-gradient-via-dark: 29 46 255;
+  --theme-gradient-to-dark: 0 212 255;
+  --theme-print-accent: 22 38 217;
+  --theme-print-text: 16 17 48;
+}
