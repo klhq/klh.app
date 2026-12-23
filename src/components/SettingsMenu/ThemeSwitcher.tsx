@@ -7,7 +7,7 @@ import {
   TooltipContent,
 } from '@/components/ui/tooltip';
 import { trackEvent } from '@/lib/analytics';
-import { useTheme } from '@klh-app/use-theme';
+import { useTheme } from '@klhapp/theme/react';
 import Button from './Button';
 import clsx from 'clsx';
 
@@ -24,15 +24,15 @@ const LABELS: Record<string, string> = {
 };
 
 const ThemeSwitcher: FC = () => {
-  const { theme, setTheme } = useTheme();
+  const { mode, setMode } = useTheme();
 
   const handleToggle = () => {
-    const next = CYCLE[theme] ?? 'system';
-    setTheme(next);
+    const next = (CYCLE[mode] ?? 'system') as 'system' | 'light' | 'dark';
+    setMode(next);
     trackEvent('theme_toggle', { theme: next });
   };
 
-  const label = LABELS[theme] ?? 'Toggle theme';
+  const label = LABELS[mode] ?? 'Toggle theme';
 
   const iconClasses =
     'absolute inset-0 size-6 transition-all duration-300 group-hover:rotate-12 group-active:scale-90';
@@ -51,19 +51,19 @@ const ThemeSwitcher: FC = () => {
           <SunMoon
             className={clsx(
               iconClasses,
-              theme === 'system' ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
+              mode === 'system' ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
             )}
           />
           <Sun
             className={clsx(
               iconClasses,
-              theme === 'light' ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
+              mode === 'light' ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
             )}
           />
           <Moon
             className={clsx(
               iconClasses,
-              theme === 'dark' ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
+              mode === 'dark' ? 'scale-100 opacity-100' : 'scale-0 opacity-0'
             )}
           />
         </div>

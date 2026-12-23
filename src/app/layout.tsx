@@ -1,7 +1,8 @@
 import type { Metadata } from 'next';
 import Script from 'next/script';
 import { JetBrains_Mono, Geist } from 'next/font/google';
-import { ThemeProvider, ThemeScript } from '@klh-app/use-theme';
+import { ThemeProvider } from '@klhapp/theme/react';
+import { ThemeScript } from '@klhapp/theme/react/script';
 import { TooltipProvider } from '@/components/ui/tooltip';
 import './globals.css';
 import { getThemeCSSVariables } from '@/theme';
@@ -63,10 +64,10 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        <ThemeScript attribute="class" value={{ dark: 'dark' }} />
+        <ThemeScript modeAttribute="class" modeValue={{ light: '', dark: 'dark' }} modeStorageKey="theme" />
       </head>
       <body className={`${geist.variable} ${jetbrainsMono.variable} font-sans`}>
-        <ThemeProvider attribute="class" value={{ dark: 'dark' }}>
+        <ThemeProvider modeAttribute="class" modeValue={{ light: '', dark: 'dark' }} modeStorageKey="theme">
           <TooltipProvider delay={200}>
             {children}
           </TooltipProvider>

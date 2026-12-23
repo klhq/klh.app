@@ -20,7 +20,7 @@ Content is fetched from a private GitHub repo at build time. Identity data (name
 - **Framework:** Next.js 16 (App Router, SSG)
 - **Runtime:** Bun
 - **Styling:** Tailwind CSS v4, `@tailwindcss/typography`
-- **Theme:** [`@klh-app/use-theme`](https://www.npmjs.com/package/@klh-app/use-theme) (system/light/dark)
+- **Theme:** [`@klhapp/theme`](https://www.npmjs.com/package/@klhapp/theme) (system/light/dark)
 - **Blog:** MDX via `next-mdx-remote`, syntax highlighting with Shiki
 - **i18n:** `en`, `zh-TW`, `zh-CN` via `next-intl` (routing + locale detection)
 - **Deployment:** Vercel (static), Cloudflare DNS
