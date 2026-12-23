@@ -30,6 +30,14 @@ export const THEME_PRESETS: Record<string, ThemeColors> = themePresets as Record
 
 export const THEME_PRESET_NAMES = Object.keys(THEME_PRESETS);
 
+export function getDefaultThemePreset(): string {
+  const presetName = process.env.NEXT_PUBLIC_THEME_PRESET;
+  if (presetName && THEME_PRESETS[presetName]) {
+    return presetName;
+  }
+  return 'default';
+}
+
 export function getThemeColors(): ThemeColors {
   const presetName = process.env.NEXT_PUBLIC_THEME_PRESET;
   if (presetName && THEME_PRESETS[presetName]) {

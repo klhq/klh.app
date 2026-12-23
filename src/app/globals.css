@@ -1,10 +1,9 @@
 @import 'tailwindcss';
+@import "@klhapp/theme/tailwind";
 @import "tw-animate-css";
 @import "shadcn/tailwind.css";
+@import "../theme/presets.css";
 @plugin '@tailwindcss/typography';
-
-/* Tailwind v4: dark mode via .dark class selector (not media query) */
-@custom-variant dark (&:where(.dark, .dark *));
 
 /* --- THEME CONFIGURATION (Tailwind v4) --- */
 @theme {
