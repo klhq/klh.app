@@ -51,6 +51,15 @@ export const metadata: Metadata = {
 
 const themeCSSVariables = getThemeCSSVariables();
 
+// The script and the provider must get the same options.
+// `theme` already holds each visitor's light/dark choice, so the palette needs its own key.
+const themeOptions = {
+  modeAttribute: 'class',
+  modeValue: { light: '', dark: 'dark' },
+  modeStorageKey: 'theme',
+  themeStorageKey: 'palette',
+};
+
 export default function RootLayout({
   children,
 }: Readonly<{
@@ -64,10 +73,10 @@ export default function RootLayout({
       suppressHydrationWarning
     >
       <head>
-        <ThemeScript modeAttribute="class" modeValue={{ light: '', dark: 'dark' }} modeStorageKey="theme" />
+        <ThemeScript {...themeOptions} />
       </head>
       <body className={`${geist.variable} ${jetbrainsMono.variable} font-sans`}>
-        <ThemeProvider modeAttribute="class" modeValue={{ light: '', dark: 'dark' }} modeStorageKey="theme">
+        <ThemeProvider {...themeOptions}>
           <TooltipProvider delay={200}>
             {children}
           </TooltipProvider>
