@@ -84,9 +84,8 @@ export default function RootLayout({
         {process.env.NEXT_PUBLIC_UMAMI_ID && (
           <Script
             defer
-            src="/stats/stats.js"
+            src="https://analytics.klh.app/script.js"
             data-website-id={process.env.NEXT_PUBLIC_UMAMI_ID}
-            data-host-url="/stats"
           />
         )}
       </body>
