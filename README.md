@@ -24,7 +24,7 @@ Content is fetched from a private GitHub repo at build time. Identity data (name
 - **Blog:** MDX via `next-mdx-remote`, syntax highlighting with Shiki
 - **i18n:** `en`, `zh-TW`, `zh-CN` via `next-intl` (routing + locale detection)
 - **Deployment:** Vercel (static), Cloudflare DNS
-- **Analytics:** Self-hosted [Umami](https://umami.is) (tracker proxied same-origin via `/stats/*` rewrites)
+- **Analytics:** Self-hosted [Umami](https://umami.is) (tracker loaded directly from `analytics.klh.app`)
 
 ## Routes
 
